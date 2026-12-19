@@ -1,0 +1,1338 @@
+{
+  "all": {
+    "start": "2023-12-01",
+    "end": "2026-11-30"
+  },
+  "recent": {
+    "start": "2026-06-01",
+    "end": "2026-11-30"
+  },
+  "full": {
+    "revenue": 401354000,
+    "paymentCount": 1286,
+    "rentalCount": 574,
+    "months": [
+      {
+        "month": "2023-12",
+        "label": "Des",
+        "revenue": 7140000,
+        "rentals": 11
+      },
+      {
+        "month": "2024-01",
+        "label": "Jan",
+        "revenue": 8344000,
+        "rentals": 12
+      },
+      {
+        "month": "2024-02",
+        "label": "Feb",
+        "revenue": 8674000,
+        "rentals": 12
+      },
+      {
+        "month": "2024-03",
+        "label": "Mar",
+        "revenue": 8969000,
+        "rentals": 12
+      },
+      {
+        "month": "2024-04",
+        "label": "Apr",
+        "revenue": 10655000,
+        "rentals": 15
+      },
+      {
+        "month": "2024-05",
+        "label": "Mei",
+        "revenue": 9535000,
+        "rentals": 14
+      },
+      {
+        "month": "2024-06",
+        "label": "Jun",
+        "revenue": 8664000,
+        "rentals": 13
+      },
+      {
+        "month": "2024-07",
+        "label": "Jul",
+        "revenue": 10505000,
+        "rentals": 16
+      },
+      {
+        "month": "2024-08",
+        "label": "Agu",
+        "revenue": 11068000,
+        "rentals": 15
+      },
+      {
+        "month": "2024-09",
+        "label": "Sep",
+        "revenue": 11430000,
+        "rentals": 14
+      },
+      {
+        "month": "2024-10",
+        "label": "Okt",
+        "revenue": 11620000,
+        "rentals": 16
+      },
+      {
+        "month": "2024-11",
+        "label": "Nov",
+        "revenue": 9855000,
+        "rentals": 15
+      },
+      {
+        "month": "2024-12",
+        "label": "Des",
+        "revenue": 11585000,
+        "rentals": 18
+      },
+      {
+        "month": "2025-01",
+        "label": "Jan",
+        "revenue": 11321000,
+        "rentals": 13
+      },
+      {
+        "month": "2025-02",
+        "label": "Feb",
+        "revenue": 11831000,
+        "rentals": 15
+      },
+      {
+        "month": "2025-03",
+        "label": "Mar",
+        "revenue": 11318500,
+        "rentals": 17
+      },
+      {
+        "month": "2025-04",
+        "label": "Apr",
+        "revenue": 9417000,
+        "rentals": 16
+      },
+      {
+        "month": "2025-05",
+        "label": "Mei",
+        "revenue": 10396000,
+        "rentals": 15
+      },
+      {
+        "month": "2025-06",
+        "label": "Jun",
+        "revenue": 9883500,
+        "rentals": 18
+      },
+      {
+        "month": "2025-07",
+        "label": "Jul",
+        "revenue": 12397000,
+        "rentals": 18
+      },
+      {
+        "month": "2025-08",
+        "label": "Agu",
+        "revenue": 16335000,
+        "rentals": 21
+      },
+      {
+        "month": "2025-09",
+        "label": "Sep",
+        "revenue": 9622500,
+        "rentals": 15
+      },
+      {
+        "month": "2025-10",
+        "label": "Okt",
+        "revenue": 13213000,
+        "rentals": 18
+      },
+      {
+        "month": "2025-11",
+        "label": "Nov",
+        "revenue": 14214500,
+        "rentals": 18
+      },
+      {
+        "month": "2025-12",
+        "label": "Des",
+        "revenue": 16033000,
+        "rentals": 21
+      },
+      {
+        "month": "2026-01",
+        "label": "Jan",
+        "revenue": 10703000,
+        "rentals": 15
+      },
+      {
+        "month": "2026-02",
+        "label": "Feb",
+        "revenue": 9417500,
+        "rentals": 15
+      },
+      {
+        "month": "2026-03",
+        "label": "Mar",
+        "revenue": 11210000,
+        "rentals": 19
+      },
+      {
+        "month": "2026-04",
+        "label": "Apr",
+        "revenue": 11777000,
+        "rentals": 17
+      },
+      {
+        "month": "2026-05",
+        "label": "Mei",
+        "revenue": 15200000,
+        "rentals": 22
+      },
+      {
+        "month": "2026-06",
+        "label": "Jun",
+        "revenue": 9285000,
+        "rentals": 14
+      },
+      {
+        "month": "2026-07",
+        "label": "Jul",
+        "revenue": 12199000,
+        "rentals": 15
+      },
+      {
+        "month": "2026-08",
+        "label": "Agu",
+        "revenue": 9190000,
+        "rentals": 15
+      },
+      {
+        "month": "2026-09",
+        "label": "Sep",
+        "revenue": 11853000,
+        "rentals": 18
+      },
+      {
+        "month": "2026-10",
+        "label": "Okt",
+        "revenue": 13422500,
+        "rentals": 17
+      },
+      {
+        "month": "2026-11",
+        "label": "Nov",
+        "revenue": 13071000,
+        "rentals": 19
+      }
+    ],
+    "ranked": [
+      {
+        "id": "MB-01",
+        "count": 113,
+        "label": "Toyota Avanza"
+      },
+      {
+        "id": "MB-03",
+        "count": 88,
+        "label": "Mitsubishi Xpander"
+      },
+      {
+        "id": "MB-05",
+        "count": 84,
+        "label": "Honda Brio"
+      },
+      {
+        "id": "MB-07",
+        "count": 59,
+        "label": "Daihatsu Ayla"
+      },
+      {
+        "id": "MB-08",
+        "count": 50,
+        "label": "Suzuki Ignis"
+      },
+      {
+        "id": "MB-11",
+        "count": 48,
+        "label": "Daihatsu Terios"
+      },
+      {
+        "id": "MB-04",
+        "count": 46,
+        "label": "Suzuki Ertiga"
+      },
+      {
+        "id": "MB-09",
+        "count": 45,
+        "label": "Toyota Rush"
+      },
+      {
+        "id": "MB-10",
+        "count": 40,
+        "label": "Honda BR-V"
+      },
+      {
+        "id": "MB-06",
+        "count": 38,
+        "label": "Toyota Agya"
+      },
+      {
+        "id": "MB-12",
+        "count": 37,
+        "label": "Hyundai Creta"
+      },
+      {
+        "id": "MB-02",
+        "count": 32,
+        "label": "Daihatsu Xenia"
+      }
+    ]
+  },
+  "recentResult": {
+    "revenue": 69020500,
+    "paymentCount": 219,
+    "rentalCount": 98,
+    "months": [
+      {
+        "month": "2026-06",
+        "label": "Jun",
+        "revenue": 9285000,
+        "rentals": 14
+      },
+      {
+        "month": "2026-07",
+        "label": "Jul",
+        "revenue": 12199000,
+        "rentals": 15
+      },
+      {
+        "month": "2026-08",
+        "label": "Agu",
+        "revenue": 9190000,
+        "rentals": 15
+      },
+      {
+        "month": "2026-09",
+        "label": "Sep",
+        "revenue": 11853000,
+        "rentals": 18
+      },
+      {
+        "month": "2026-10",
+        "label": "Okt",
+        "revenue": 13422500,
+        "rentals": 17
+      },
+      {
+        "month": "2026-11",
+        "label": "Nov",
+        "revenue": 13071000,
+        "rentals": 19
+      }
+    ],
+    "ranked": [
+      {
+        "id": "MB-01",
+        "count": 25,
+        "label": "Toyota Avanza"
+      },
+      {
+        "id": "MB-03",
+        "count": 16,
+        "label": "Mitsubishi Xpander"
+      },
+      {
+        "id": "MB-05",
+        "count": 16,
+        "label": "Honda Brio"
+      },
+      {
+        "id": "MB-04",
+        "count": 12,
+        "label": "Suzuki Ertiga"
+      },
+      {
+        "id": "MB-09",
+        "count": 11,
+        "label": "Toyota Rush"
+      },
+      {
+        "id": "MB-07",
+        "count": 9,
+        "label": "Daihatsu Ayla"
+      },
+      {
+        "id": "MB-08",
+        "count": 6,
+        "label": "Suzuki Ignis"
+      },
+      {
+        "id": "MB-12",
+        "count": 6,
+        "label": "Hyundai Creta"
+      },
+      {
+        "id": "MB-10",
+        "count": 5,
+        "label": "Honda BR-V"
+      },
+      {
+        "id": "MB-02",
+        "count": 4,
+        "label": "Daihatsu Xenia"
+      },
+      {
+        "id": "MB-06",
+        "count": 4,
+        "label": "Toyota Agya"
+      },
+      {
+        "id": "MB-11",
+        "count": 3,
+        "label": "Daihatsu Terios"
+      }
+    ]
+  },
+  "categories": {
+    "MPV": {
+      "full": {
+        "revenue": 401354000,
+        "paymentCount": 1286,
+        "rentalCount": 262,
+        "months": [
+          {
+            "month": "2023-12",
+            "label": "Des",
+            "revenue": 7140000,
+            "rentals": 6
+          },
+          {
+            "month": "2024-01",
+            "label": "Jan",
+            "revenue": 8344000,
+            "rentals": 6
+          },
+          {
+            "month": "2024-02",
+            "label": "Feb",
+            "revenue": 8674000,
+            "rentals": 5
+          },
+          {
+            "month": "2024-03",
+            "label": "Mar",
+            "revenue": 8969000,
+            "rentals": 7
+          },
+          {
+            "month": "2024-04",
+            "label": "Apr",
+            "revenue": 10655000,
+            "rentals": 8
+          },
+          {
+            "month": "2024-05",
+            "label": "Mei",
+            "revenue": 9535000,
+            "rentals": 5
+          },
+          {
+            "month": "2024-06",
+            "label": "Jun",
+            "revenue": 8664000,
+            "rentals": 5
+          },
+          {
+            "month": "2024-07",
+            "label": "Jul",
+            "revenue": 10505000,
+            "rentals": 4
+          },
+          {
+            "month": "2024-08",
+            "label": "Agu",
+            "revenue": 11068000,
+            "rentals": 7
+          },
+          {
+            "month": "2024-09",
+            "label": "Sep",
+            "revenue": 11430000,
+            "rentals": 4
+          },
+          {
+            "month": "2024-10",
+            "label": "Okt",
+            "revenue": 11620000,
+            "rentals": 4
+          },
+          {
+            "month": "2024-11",
+            "label": "Nov",
+            "revenue": 9855000,
+            "rentals": 6
+          },
+          {
+            "month": "2024-12",
+            "label": "Des",
+            "revenue": 11585000,
+            "rentals": 8
+          },
+          {
+            "month": "2025-01",
+            "label": "Jan",
+            "revenue": 11321000,
+            "rentals": 6
+          },
+          {
+            "month": "2025-02",
+            "label": "Feb",
+            "revenue": 11831000,
+            "rentals": 5
+          },
+          {
+            "month": "2025-03",
+            "label": "Mar",
+            "revenue": 11318500,
+            "rentals": 6
+          },
+          {
+            "month": "2025-04",
+            "label": "Apr",
+            "revenue": 9417000,
+            "rentals": 7
+          },
+          {
+            "month": "2025-05",
+            "label": "Mei",
+            "revenue": 10396000,
+            "rentals": 8
+          },
+          {
+            "month": "2025-06",
+            "label": "Jun",
+            "revenue": 9883500,
+            "rentals": 7
+          },
+          {
+            "month": "2025-07",
+            "label": "Jul",
+            "revenue": 12397000,
+            "rentals": 10
+          },
+          {
+            "month": "2025-08",
+            "label": "Agu",
+            "revenue": 16335000,
+            "rentals": 12
+          },
+          {
+            "month": "2025-09",
+            "label": "Sep",
+            "revenue": 9622500,
+            "rentals": 10
+          },
+          {
+            "month": "2025-10",
+            "label": "Okt",
+            "revenue": 13213000,
+            "rentals": 7
+          },
+          {
+            "month": "2025-11",
+            "label": "Nov",
+            "revenue": 14214500,
+            "rentals": 5
+          },
+          {
+            "month": "2025-12",
+            "label": "Des",
+            "revenue": 16033000,
+            "rentals": 7
+          },
+          {
+            "month": "2026-01",
+            "label": "Jan",
+            "revenue": 10703000,
+            "rentals": 6
+          },
+          {
+            "month": "2026-02",
+            "label": "Feb",
+            "revenue": 9417500,
+            "rentals": 4
+          },
+          {
+            "month": "2026-03",
+            "label": "Mar",
+            "revenue": 11210000,
+            "rentals": 14
+          },
+          {
+            "month": "2026-04",
+            "label": "Apr",
+            "revenue": 11777000,
+            "rentals": 10
+          },
+          {
+            "month": "2026-05",
+            "label": "Mei",
+            "revenue": 15200000,
+            "rentals": 12
+          },
+          {
+            "month": "2026-06",
+            "label": "Jun",
+            "revenue": 9285000,
+            "rentals": 9
+          },
+          {
+            "month": "2026-07",
+            "label": "Jul",
+            "revenue": 12199000,
+            "rentals": 9
+          },
+          {
+            "month": "2026-08",
+            "label": "Agu",
+            "revenue": 9190000,
+            "rentals": 6
+          },
+          {
+            "month": "2026-09",
+            "label": "Sep",
+            "revenue": 11853000,
+            "rentals": 9
+          },
+          {
+            "month": "2026-10",
+            "label": "Okt",
+            "revenue": 13422500,
+            "rentals": 8
+          },
+          {
+            "month": "2026-11",
+            "label": "Nov",
+            "revenue": 13071000,
+            "rentals": 10
+          }
+        ],
+        "ranked": [
+          {
+            "id": "MB-01",
+            "count": 113,
+            "label": "Toyota Avanza"
+          },
+          {
+            "id": "MB-03",
+            "count": 88,
+            "label": "Mitsubishi Xpander"
+          },
+          {
+            "id": "MB-04",
+            "count": 46,
+            "label": "Suzuki Ertiga"
+          },
+          {
+            "id": "MB-02",
+            "count": 32,
+            "label": "Daihatsu Xenia"
+          }
+        ]
+      },
+      "recent": {
+        "revenue": 69020500,
+        "paymentCount": 219,
+        "rentalCount": 51,
+        "months": [
+          {
+            "month": "2026-06",
+            "label": "Jun",
+            "revenue": 9285000,
+            "rentals": 9
+          },
+          {
+            "month": "2026-07",
+            "label": "Jul",
+            "revenue": 12199000,
+            "rentals": 9
+          },
+          {
+            "month": "2026-08",
+            "label": "Agu",
+            "revenue": 9190000,
+            "rentals": 6
+          },
+          {
+            "month": "2026-09",
+            "label": "Sep",
+            "revenue": 11853000,
+            "rentals": 9
+          },
+          {
+            "month": "2026-10",
+            "label": "Okt",
+            "revenue": 13422500,
+            "rentals": 8
+          },
+          {
+            "month": "2026-11",
+            "label": "Nov",
+            "revenue": 13071000,
+            "rentals": 10
+          }
+        ],
+        "ranked": [
+          {
+            "id": "MB-01",
+            "count": 25,
+            "label": "Toyota Avanza"
+          },
+          {
+            "id": "MB-03",
+            "count": 16,
+            "label": "Mitsubishi Xpander"
+          },
+          {
+            "id": "MB-04",
+            "count": 12,
+            "label": "Suzuki Ertiga"
+          },
+          {
+            "id": "MB-02",
+            "count": 4,
+            "label": "Daihatsu Xenia"
+          }
+        ]
+      }
+    },
+    "City Car": {
+      "full": {
+        "revenue": 401354000,
+        "paymentCount": 1286,
+        "rentalCount": 222,
+        "months": [
+          {
+            "month": "2023-12",
+            "label": "Des",
+            "revenue": 7140000,
+            "rentals": 1
+          },
+          {
+            "month": "2024-01",
+            "label": "Jan",
+            "revenue": 8344000,
+            "rentals": 4
+          },
+          {
+            "month": "2024-02",
+            "label": "Feb",
+            "revenue": 8674000,
+            "rentals": 5
+          },
+          {
+            "month": "2024-03",
+            "label": "Mar",
+            "revenue": 8969000,
+            "rentals": 5
+          },
+          {
+            "month": "2024-04",
+            "label": "Apr",
+            "revenue": 10655000,
+            "rentals": 5
+          },
+          {
+            "month": "2024-05",
+            "label": "Mei",
+            "revenue": 9535000,
+            "rentals": 9
+          },
+          {
+            "month": "2024-06",
+            "label": "Jun",
+            "revenue": 8664000,
+            "rentals": 6
+          },
+          {
+            "month": "2024-07",
+            "label": "Jul",
+            "revenue": 10505000,
+            "rentals": 9
+          },
+          {
+            "month": "2024-08",
+            "label": "Agu",
+            "revenue": 11068000,
+            "rentals": 4
+          },
+          {
+            "month": "2024-09",
+            "label": "Sep",
+            "revenue": 11430000,
+            "rentals": 6
+          },
+          {
+            "month": "2024-10",
+            "label": "Okt",
+            "revenue": 11620000,
+            "rentals": 8
+          },
+          {
+            "month": "2024-11",
+            "label": "Nov",
+            "revenue": 9855000,
+            "rentals": 6
+          },
+          {
+            "month": "2024-12",
+            "label": "Des",
+            "revenue": 11585000,
+            "rentals": 6
+          },
+          {
+            "month": "2025-01",
+            "label": "Jan",
+            "revenue": 11321000,
+            "rentals": 3
+          },
+          {
+            "month": "2025-02",
+            "label": "Feb",
+            "revenue": 11831000,
+            "rentals": 8
+          },
+          {
+            "month": "2025-03",
+            "label": "Mar",
+            "revenue": 11318500,
+            "rentals": 6
+          },
+          {
+            "month": "2025-04",
+            "label": "Apr",
+            "revenue": 9417000,
+            "rentals": 11
+          },
+          {
+            "month": "2025-05",
+            "label": "Mei",
+            "revenue": 10396000,
+            "rentals": 5
+          },
+          {
+            "month": "2025-06",
+            "label": "Jun",
+            "revenue": 9883500,
+            "rentals": 11
+          },
+          {
+            "month": "2025-07",
+            "label": "Jul",
+            "revenue": 12397000,
+            "rentals": 8
+          },
+          {
+            "month": "2025-08",
+            "label": "Agu",
+            "revenue": 16335000,
+            "rentals": 8
+          },
+          {
+            "month": "2025-09",
+            "label": "Sep",
+            "revenue": 9622500,
+            "rentals": 5
+          },
+          {
+            "month": "2025-10",
+            "label": "Okt",
+            "revenue": 13213000,
+            "rentals": 4
+          },
+          {
+            "month": "2025-11",
+            "label": "Nov",
+            "revenue": 14214500,
+            "rentals": 10
+          },
+          {
+            "month": "2025-12",
+            "label": "Des",
+            "revenue": 16033000,
+            "rentals": 6
+          },
+          {
+            "month": "2026-01",
+            "label": "Jan",
+            "revenue": 10703000,
+            "rentals": 5
+          },
+          {
+            "month": "2026-02",
+            "label": "Feb",
+            "revenue": 9417500,
+            "rentals": 5
+          },
+          {
+            "month": "2026-03",
+            "label": "Mar",
+            "revenue": 11210000,
+            "rentals": 6
+          },
+          {
+            "month": "2026-04",
+            "label": "Apr",
+            "revenue": 11777000,
+            "rentals": 4
+          },
+          {
+            "month": "2026-05",
+            "label": "Mei",
+            "revenue": 15200000,
+            "rentals": 9
+          },
+          {
+            "month": "2026-06",
+            "label": "Jun",
+            "revenue": 9285000,
+            "rentals": 4
+          },
+          {
+            "month": "2026-07",
+            "label": "Jul",
+            "revenue": 12199000,
+            "rentals": 5
+          },
+          {
+            "month": "2026-08",
+            "label": "Agu",
+            "revenue": 9190000,
+            "rentals": 6
+          },
+          {
+            "month": "2026-09",
+            "label": "Sep",
+            "revenue": 11853000,
+            "rentals": 6
+          },
+          {
+            "month": "2026-10",
+            "label": "Okt",
+            "revenue": 13422500,
+            "rentals": 5
+          },
+          {
+            "month": "2026-11",
+            "label": "Nov",
+            "revenue": 13071000,
+            "rentals": 8
+          }
+        ],
+        "ranked": [
+          {
+            "id": "MB-05",
+            "count": 84,
+            "label": "Honda Brio"
+          },
+          {
+            "id": "MB-07",
+            "count": 59,
+            "label": "Daihatsu Ayla"
+          },
+          {
+            "id": "MB-08",
+            "count": 50,
+            "label": "Suzuki Ignis"
+          },
+          {
+            "id": "MB-06",
+            "count": 38,
+            "label": "Toyota Agya"
+          }
+        ]
+      },
+      "recent": {
+        "revenue": 69020500,
+        "paymentCount": 219,
+        "rentalCount": 34,
+        "months": [
+          {
+            "month": "2026-06",
+            "label": "Jun",
+            "revenue": 9285000,
+            "rentals": 4
+          },
+          {
+            "month": "2026-07",
+            "label": "Jul",
+            "revenue": 12199000,
+            "rentals": 5
+          },
+          {
+            "month": "2026-08",
+            "label": "Agu",
+            "revenue": 9190000,
+            "rentals": 6
+          },
+          {
+            "month": "2026-09",
+            "label": "Sep",
+            "revenue": 11853000,
+            "rentals": 6
+          },
+          {
+            "month": "2026-10",
+            "label": "Okt",
+            "revenue": 13422500,
+            "rentals": 5
+          },
+          {
+            "month": "2026-11",
+            "label": "Nov",
+            "revenue": 13071000,
+            "rentals": 8
+          }
+        ],
+        "ranked": [
+          {
+            "id": "MB-05",
+            "count": 16,
+            "label": "Honda Brio"
+          },
+          {
+            "id": "MB-07",
+            "count": 9,
+            "label": "Daihatsu Ayla"
+          },
+          {
+            "id": "MB-08",
+            "count": 6,
+            "label": "Suzuki Ignis"
+          },
+          {
+            "id": "MB-06",
+            "count": 4,
+            "label": "Toyota Agya"
+          }
+        ]
+      }
+    },
+    "SUV": {
+      "full": {
+        "revenue": 401354000,
+        "paymentCount": 1286,
+        "rentalCount": 162,
+        "months": [
+          {
+            "month": "2023-12",
+            "label": "Des",
+            "revenue": 7140000,
+            "rentals": 5
+          },
+          {
+            "month": "2024-01",
+            "label": "Jan",
+            "revenue": 8344000,
+            "rentals": 3
+          },
+          {
+            "month": "2024-02",
+            "label": "Feb",
+            "revenue": 8674000,
+            "rentals": 5
+          },
+          {
+            "month": "2024-03",
+            "label": "Mar",
+            "revenue": 8969000,
+            "rentals": 1
+          },
+          {
+            "month": "2024-04",
+            "label": "Apr",
+            "revenue": 10655000,
+            "rentals": 4
+          },
+          {
+            "month": "2024-05",
+            "label": "Mei",
+            "revenue": 9535000,
+            "rentals": 2
+          },
+          {
+            "month": "2024-06",
+            "label": "Jun",
+            "revenue": 8664000,
+            "rentals": 4
+          },
+          {
+            "month": "2024-07",
+            "label": "Jul",
+            "revenue": 10505000,
+            "rentals": 6
+          },
+          {
+            "month": "2024-08",
+            "label": "Agu",
+            "revenue": 11068000,
+            "rentals": 6
+          },
+          {
+            "month": "2024-09",
+            "label": "Sep",
+            "revenue": 11430000,
+            "rentals": 5
+          },
+          {
+            "month": "2024-10",
+            "label": "Okt",
+            "revenue": 11620000,
+            "rentals": 6
+          },
+          {
+            "month": "2024-11",
+            "label": "Nov",
+            "revenue": 9855000,
+            "rentals": 5
+          },
+          {
+            "month": "2024-12",
+            "label": "Des",
+            "revenue": 11585000,
+            "rentals": 5
+          },
+          {
+            "month": "2025-01",
+            "label": "Jan",
+            "revenue": 11321000,
+            "rentals": 5
+          },
+          {
+            "month": "2025-02",
+            "label": "Feb",
+            "revenue": 11831000,
+            "rentals": 4
+          },
+          {
+            "month": "2025-03",
+            "label": "Mar",
+            "revenue": 11318500,
+            "rentals": 6
+          },
+          {
+            "month": "2025-04",
+            "label": "Apr",
+            "revenue": 9417000,
+            "rentals": 1
+          },
+          {
+            "month": "2025-05",
+            "label": "Mei",
+            "revenue": 10396000,
+            "rentals": 5
+          },
+          {
+            "month": "2025-06",
+            "label": "Jun",
+            "revenue": 9883500,
+            "rentals": 1
+          },
+          {
+            "month": "2025-07",
+            "label": "Jul",
+            "revenue": 12397000,
+            "rentals": 4
+          },
+          {
+            "month": "2025-08",
+            "label": "Agu",
+            "revenue": 16335000,
+            "rentals": 4
+          },
+          {
+            "month": "2025-09",
+            "label": "Sep",
+            "revenue": 9622500,
+            "rentals": 1
+          },
+          {
+            "month": "2025-10",
+            "label": "Okt",
+            "revenue": 13213000,
+            "rentals": 8
+          },
+          {
+            "month": "2025-11",
+            "label": "Nov",
+            "revenue": 14214500,
+            "rentals": 8
+          },
+          {
+            "month": "2025-12",
+            "label": "Des",
+            "revenue": 16033000,
+            "rentals": 10
+          },
+          {
+            "month": "2026-01",
+            "label": "Jan",
+            "revenue": 10703000,
+            "rentals": 6
+          },
+          {
+            "month": "2026-02",
+            "label": "Feb",
+            "revenue": 9417500,
+            "rentals": 8
+          },
+          {
+            "month": "2026-03",
+            "label": "Mar",
+            "revenue": 11210000,
+            "rentals": 1
+          },
+          {
+            "month": "2026-04",
+            "label": "Apr",
+            "revenue": 11777000,
+            "rentals": 5
+          },
+          {
+            "month": "2026-05",
+            "label": "Mei",
+            "revenue": 15200000,
+            "rentals": 5
+          },
+          {
+            "month": "2026-06",
+            "label": "Jun",
+            "revenue": 9285000,
+            "rentals": 2
+          },
+          {
+            "month": "2026-07",
+            "label": "Jul",
+            "revenue": 12199000,
+            "rentals": 3
+          },
+          {
+            "month": "2026-08",
+            "label": "Agu",
+            "revenue": 9190000,
+            "rentals": 4
+          },
+          {
+            "month": "2026-09",
+            "label": "Sep",
+            "revenue": 11853000,
+            "rentals": 5
+          },
+          {
+            "month": "2026-10",
+            "label": "Okt",
+            "revenue": 13422500,
+            "rentals": 6
+          },
+          {
+            "month": "2026-11",
+            "label": "Nov",
+            "revenue": 13071000,
+            "rentals": 3
+          }
+        ],
+        "ranked": [
+          {
+            "id": "MB-11",
+            "count": 48,
+            "label": "Daihatsu Terios"
+          },
+          {
+            "id": "MB-09",
+            "count": 45,
+            "label": "Toyota Rush"
+          },
+          {
+            "id": "MB-10",
+            "count": 40,
+            "label": "Honda BR-V"
+          },
+          {
+            "id": "MB-12",
+            "count": 37,
+            "label": "Hyundai Creta"
+          }
+        ]
+      },
+      "recent": {
+        "revenue": 69020500,
+        "paymentCount": 219,
+        "rentalCount": 23,
+        "months": [
+          {
+            "month": "2026-06",
+            "label": "Jun",
+            "revenue": 9285000,
+            "rentals": 2
+          },
+          {
+            "month": "2026-07",
+            "label": "Jul",
+            "revenue": 12199000,
+            "rentals": 3
+          },
+          {
+            "month": "2026-08",
+            "label": "Agu",
+            "revenue": 9190000,
+            "rentals": 4
+          },
+          {
+            "month": "2026-09",
+            "label": "Sep",
+            "revenue": 11853000,
+            "rentals": 5
+          },
+          {
+            "month": "2026-10",
+            "label": "Okt",
+            "revenue": 13422500,
+            "rentals": 6
+          },
+          {
+            "month": "2026-11",
+            "label": "Nov",
+            "revenue": 13071000,
+            "rentals": 3
+          }
+        ],
+        "ranked": [
+          {
+            "id": "MB-09",
+            "count": 11,
+            "label": "Toyota Rush"
+          },
+          {
+            "id": "MB-12",
+            "count": 6,
+            "label": "Hyundai Creta"
+          },
+          {
+            "id": "MB-10",
+            "count": 5,
+            "label": "Honda BR-V"
+          },
+          {
+            "id": "MB-11",
+            "count": 3,
+            "label": "Daihatsu Terios"
+          }
+        ]
+      }
+    }
+  }
+}

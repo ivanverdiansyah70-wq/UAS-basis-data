@@ -1,0 +1,7 @@
+﻿PASS T18: full and recent, all three categories, 36/6 monthly series and rankings.
+pengajuan 709
+detail_sewa 885
+pembayaran 1286
+pengembalian 680
+perpanjangan 82
+alokasi_aktif 0

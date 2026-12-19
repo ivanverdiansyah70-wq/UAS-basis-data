@@ -1,0 +1,10 @@
+@import "tailwindcss" source(none);
+@source "../index.html";
+@source "./";
+
+:root {
+  --background: #fff;
+  --foreground: #181b2b;
+  --border: #e6e8f0;
+  --muted-foreground: #6e738a;
+}

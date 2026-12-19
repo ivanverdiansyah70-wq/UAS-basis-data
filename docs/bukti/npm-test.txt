@@ -1,0 +1,18 @@
+﻿
+> roda-rental-analytics@1.0.0 test
+> node --test
+
+✔ pengajuan multi-unit dihitung sekali dan kategori memakai riwayat serah terima (3.2253ms)
+✔ refund mengurangi kas pada bulan pencatatannya (0.2601ms)
+✔ periode tanpa transaksi mempertahankan jumlah nol (0.7994ms)
+✔ dataset simulasi sesuai cakupan dan jumlah kas bisa ditelusuri (6.1007ms)
+✔ simulasi memakai tarif mobil, menolak durasi tidak valid, dan menghasilkan harga yang tepat (0.9999ms)
+✔ penambahan simulasi lintas bulan memperbarui pendapatan, jumlah sewa, dan pemakaian unit sekali (9.9344ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 158.6974

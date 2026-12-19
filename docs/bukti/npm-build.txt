@@ -1,0 +1,3 @@
+
+> roda-rental-analytics@1.0.0 build
+> node frontend/build.mjs

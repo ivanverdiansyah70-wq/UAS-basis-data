@@ -1,0 +1,1 @@
+﻿PASS T02 HTTP: valid/invalid login, CSRF, unauthorized, logout; T03 CRUD and T21 cross-session persistence; dashboard/raw/export.

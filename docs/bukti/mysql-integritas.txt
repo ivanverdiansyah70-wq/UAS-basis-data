@@ -1,0 +1,68 @@
+﻿Tables_in_roda_uas_dev
+alokasi_aktif
+detail_sewa
+kategori_mobil
+mobil
+pembatas_akses
+pembayaran
+pengajuan
+pengaturan_rental
+pengembalian
+perpanjangan
+petugas
+riwayat_pengajuan
+schema_migrations
+Table	Create Table
+pengajuan	CREATE TABLE `pengajuan` (\n  `id` bigint unsigned NOT NULL AUTO_INCREMENT,\n  `kode` varchar(48) NOT NULL,\n  `nama_pelanggan` varchar(100) NOT NULL,\n  `nomor_hp` varchar(24) NOT NULL,\n  `diajukan_pada` datetime NOT NULL,\n  `status` enum('DIAJUKAN','MENUNGGU_KONFIRMASI','MENUNGGU_DP','SIAP_SERAH_TERIMA','DALAM_SEWA','MENUNGGU_PELUNASAN','SELESAI','DITOLAK','DIBATALKAN','KEDALUWARSA') NOT NULL DEFAULT 'DIAJUKAN',\n  `durasi_diminta_menit` int unsigned NOT NULL,\n  `durasi_disetujui_menit` int unsigned DEFAULT NULL,\n  `versi_tawaran` int unsigned NOT NULL DEFAULT '0',\n  `versi_dikonfirmasi` int unsigned DEFAULT NULL,\n  `batas_dp_pada` datetime NOT NULL,\n  `dikonfirmasi_pada` datetime DEFAULT NULL,\n  `minta_batal_pada` datetime DEFAULT NULL,\n  `alasan_batal` varchar(500) DEFAULT NULL,\n  `serah_terima_pada` datetime DEFAULT NULL,\n  `petugas_serah_terima_id` bigint unsigned DEFAULT NULL,\n  `asal` enum('SEED','DEMO','OPERASIONAL') NOT NULL DEFAULT 'OPERASIONAL',\n  `fingerprint_sumber` char(64) DEFAULT NULL,\n  PRIMARY KEY (`id`),\n  UNIQUE KEY `kode` (`kode`),\n  KEY `petugas_serah_terima_id` (`petugas_serah_terima_id`),\n  KEY `idx_antrean` (`status`,`diajukan_pada`),\n  KEY `idx_serah_terima` (`serah_terima_pada`),\n  CONSTRAINT `pengajuan_ibfk_1` FOREIGN KEY (`petugas_serah_terima_id`) REFERENCES `petugas` (`id`),\n  CONSTRAINT `pengajuan_chk_1` CHECK ((`durasi_diminta_menit` > 0)),\n  CONSTRAINT `pengajuan_chk_2` CHECK ((`durasi_disetujui_menit` > 0))\n) ENGINE=InnoDB AUTO_INCREMENT=710 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+Table	Create Table
+detail_sewa	CREATE TABLE `detail_sewa` (\n  `id` bigint unsigned NOT NULL AUTO_INCREMENT,\n  `pengajuan_id` bigint unsigned NOT NULL,\n  `mobil_id` bigint unsigned NOT NULL,\n  `keputusan` enum('DIMINTA','DISETUJUI','DITOLAK') NOT NULL DEFAULT 'DIMINTA',\n  `tarif_harian_disetujui` decimal(12,0) DEFAULT NULL,\n  `petugas_persetujuan_id` bigint unsigned DEFAULT NULL,\n  `disetujui_pada` datetime DEFAULT NULL,\n  `tenggat_awal_pada` datetime DEFAULT NULL,\n  `kategori_serah_terima_id` bigint unsigned DEFAULT NULL,\n  `kondisi_keluar` text,\n  `odometer_keluar` int unsigned DEFAULT NULL,\n  PRIMARY KEY (`id`),\n  UNIQUE KEY `uq_detail` (`pengajuan_id`,`mobil_id`),\n  UNIQUE KEY `uq_detail_mobil` (`id`,`mobil_id`),\n  KEY `mobil_id` (`mobil_id`),\n  KEY `petugas_persetujuan_id` (`petugas_persetujuan_id`),\n  KEY `kategori_serah_terima_id` (`kategori_serah_terima_id`),\n  CONSTRAINT `detail_sewa_ibfk_1` FOREIGN KEY (`pengajuan_id`) REFERENCES `pengajuan` (`id`),\n  CONSTRAINT `detail_sewa_ibfk_2` FOREIGN KEY (`mobil_id`) REFERENCES `mobil` (`id`),\n  CONSTRAINT `detail_sewa_ibfk_3` FOREIGN KEY (`petugas_persetujuan_id`) REFERENCES `petugas` (`id`),\n  CONSTRAINT `detail_sewa_ibfk_4` FOREIGN KEY (`kategori_serah_terima_id`) REFERENCES `kategori_mobil` (`id`),\n  CONSTRAINT `detail_sewa_chk_1` CHECK ((`tarif_harian_disetujui` > 0)),\n  CONSTRAINT `detail_sewa_chk_2` CHECK (((`keputusan` <> _utf8mb4'DISETUJUI') or (`tarif_harian_disetujui` is not null)))\n) ENGINE=InnoDB AUTO_INCREMENT=886 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+Table	Create Table
+alokasi_aktif	CREATE TABLE `alokasi_aktif` (\n  `mobil_id` bigint unsigned NOT NULL,\n  `detail_sewa_id` bigint unsigned NOT NULL,\n  `dikunci_pada` datetime NOT NULL,\n  PRIMARY KEY (`mobil_id`),\n  UNIQUE KEY `detail_sewa_id` (`detail_sewa_id`),\n  KEY `detail_sewa_id_2` (`detail_sewa_id`,`mobil_id`),\n  CONSTRAINT `alokasi_aktif_ibfk_1` FOREIGN KEY (`mobil_id`) REFERENCES `mobil` (`id`),\n  CONSTRAINT `alokasi_aktif_ibfk_2` FOREIGN KEY (`detail_sewa_id`, `mobil_id`) REFERENCES `detail_sewa` (`id`, `mobil_id`)\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+Table	Create Table
+pembayaran	CREATE TABLE `pembayaran` (\n  `id` bigint unsigned NOT NULL AUTO_INCREMENT,\n  `pengajuan_id` bigint unsigned NOT NULL,\n  `petugas_id` bigint unsigned NOT NULL,\n  `jenis` enum('DP','PELUNASAN','REFUND_DP') NOT NULL,\n  `jumlah` decimal(12,0) NOT NULL,\n  `dicatat_pada` datetime NOT NULL,\n  `pembayaran_asal_id` bigint unsigned DEFAULT NULL,\n  `jenis_asal` enum('DP','PELUNASAN','REFUND_DP') DEFAULT NULL,\n  PRIMARY KEY (`id`),\n  UNIQUE KEY `uq_jenis` (`pengajuan_id`,`jenis`),\n  UNIQUE KEY `uq_asal` (`id`,`pengajuan_id`,`jumlah`,`jenis`),\n  KEY `petugas_id` (`petugas_id`),\n  KEY `pembayaran_asal_id` (`pembayaran_asal_id`,`pengajuan_id`,`jumlah`,`jenis_asal`),\n  KEY `idx_arus_kas` (`dicatat_pada`,`jenis`),\n  CONSTRAINT `pembayaran_ibfk_1` FOREIGN KEY (`pengajuan_id`) REFERENCES `pengajuan` (`id`),\n  CONSTRAINT `pembayaran_ibfk_2` FOREIGN KEY (`petugas_id`) REFERENCES `petugas` (`id`),\n  CONSTRAINT `pembayaran_ibfk_3` FOREIGN KEY (`pembayaran_asal_id`, `pengajuan_id`, `jumlah`, `jenis_asal`) REFERENCES `pembayaran` (`id`, `pengajuan_id`, `jumlah`, `jenis`),\n  CONSTRAINT `pembayaran_chk_1` CHECK ((`jumlah` > 0)),\n  CONSTRAINT `pembayaran_chk_2` CHECK ((((`jenis` = _utf8mb4'REFUND_DP') and (`pembayaran_asal_id` is not null) and (`jenis_asal` is not null) and (`jenis_asal` = _utf8mb4'DP')) or ((`jenis` <> _utf8mb4'REFUND_DP') and (`pembayaran_asal_id` is null) and (`jenis_asal` is null))))\n) ENGINE=InnoDB AUTO_INCREMENT=1287 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+Table	Non_unique	Key_name	Seq_in_index	Column_name	Collation	Cardinality	Sub_part	Packed	Null	Index_type	Comment	Index_comment	Visible	Expression
+pengajuan	0	PRIMARY	1	id	A	709	NULL	NULL		BTREE			YES	NULL
+pengajuan	0	kode	1	kode	A	709	NULL	NULL		BTREE			YES	NULL
+pengajuan	1	petugas_serah_terima_id	1	petugas_serah_terima_id	A	2	NULL	NULL	YES	BTREE			YES	NULL
+pengajuan	1	idx_antrean	1	status	A	3	NULL	NULL		BTREE			YES	NULL
+pengajuan	1	idx_antrean	2	diajukan_pada	A	709	NULL	NULL		BTREE			YES	NULL
+pengajuan	1	idx_serah_terima	1	serah_terima_pada	A	575	NULL	NULL	YES	BTREE			YES	NULL
+Table	Non_unique	Key_name	Seq_in_index	Column_name	Collation	Cardinality	Sub_part	Packed	Null	Index_type	Comment	Index_comment	Visible	Expression
+pembayaran	0	PRIMARY	1	id	A	1286	NULL	NULL		BTREE			YES	NULL
+pembayaran	0	uq_jenis	1	pengajuan_id	A	666	NULL	NULL		BTREE			YES	NULL
+pembayaran	0	uq_jenis	2	jenis	A	1286	NULL	NULL		BTREE			YES	NULL
+pembayaran	0	uq_asal	1	id	A	1286	NULL	NULL		BTREE			YES	NULL
+pembayaran	0	uq_asal	2	pengajuan_id	A	1286	NULL	NULL		BTREE			YES	NULL
+pembayaran	0	uq_asal	3	jumlah	A	1286	NULL	NULL		BTREE			YES	NULL
+pembayaran	0	uq_asal	4	jenis	A	1286	NULL	NULL		BTREE			YES	NULL
+pembayaran	1	petugas_id	1	petugas_id	A	1	NULL	NULL		BTREE			YES	NULL
+pembayaran	1	pembayaran_asal_id	1	pembayaran_asal_id	A	47	NULL	NULL	YES	BTREE			YES	NULL
+pembayaran	1	pembayaran_asal_id	2	pengajuan_id	A	712	NULL	NULL		BTREE			YES	NULL
+pembayaran	1	pembayaran_asal_id	3	jumlah	A	1286	NULL	NULL		BTREE			YES	NULL
+pembayaran	1	pembayaran_asal_id	4	jenis_asal	A	1286	NULL	NULL	YES	BTREE			YES	NULL
+pembayaran	1	idx_arus_kas	1	dicatat_pada	A	1179	NULL	NULL		BTREE			YES	NULL
+pembayaran	1	idx_arus_kas	2	jenis	A	1268	NULL	NULL		BTREE			YES	NULL
+Table	Non_unique	Key_name	Seq_in_index	Column_name	Collation	Cardinality	Sub_part	Packed	Null	Index_type	Comment	Index_comment	Visible	Expression
+perpanjangan	0	PRIMARY	1	id	A	82	NULL	NULL		BTREE			YES	NULL
+perpanjangan	1	petugas_id	1	petugas_id	A	1	NULL	NULL		BTREE			YES	NULL
+perpanjangan	1	idx_tenggat	1	detail_sewa_id	A	82	NULL	NULL		BTREE			YES	NULL
+perpanjangan	1	idx_tenggat	2	tenggat_baru_pada	A	82	NULL	NULL		BTREE			YES	NULL
+status	jumlah
+SELESAI	574
+DITOLAK	43
+DIBATALKAN	92
+jenis	jumlah	nominal
+DP	666	122821500
+PELUNASAN	574	285725000
+REFUND_DP	46	7192500
+detail_diserahkan
+680
+alokasi
+0
+pengembalian_terlambat
+72
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	pembayaran	NULL	range	idx_arus_kas	idx_arus_kas	5	NULL	219	100.00	Using index condition
+id	select_type	table	partitions	type	possible_keys	key	key_len	ref	rows	filtered	Extra
+1	SIMPLE	p	NULL	range	PRIMARY,idx_serah_terima	idx_serah_terima	6	NULL	98	100.00	Using where; Using index
+1	SIMPLE	d	NULL	ref	uq_detail,kategori_serah_terima_id	uq_detail	8	roda_uas_dev.p.id	1	76.84	Using where

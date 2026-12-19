@@ -1,0 +1,15 @@
+SHOW TABLES;
+SHOW CREATE TABLE pengajuan;
+SHOW CREATE TABLE detail_sewa;
+SHOW CREATE TABLE alokasi_aktif;
+SHOW CREATE TABLE pembayaran;
+SHOW INDEX FROM pengajuan;
+SHOW INDEX FROM pembayaran;
+SHOW INDEX FROM perpanjangan;
+SELECT status,COUNT(*) AS jumlah FROM pengajuan GROUP BY status;
+SELECT jenis,COUNT(*) AS jumlah,SUM(jumlah) AS nominal FROM pembayaran GROUP BY jenis;
+SELECT COUNT(*) AS detail_diserahkan FROM detail_sewa WHERE kategori_serah_terima_id IS NOT NULL;
+SELECT COUNT(*) AS alokasi FROM alokasi_aktif;
+SELECT COUNT(*) AS pengembalian_terlambat FROM pengembalian WHERE denda_final>0;
+EXPLAIN SELECT SUM(CASE WHEN jenis='REFUND_DP' THEN -jumlah ELSE jumlah END) FROM pembayaran WHERE dicatat_pada>='2026-06-01' AND dicatat_pada<'2026-12-01';
+EXPLAIN SELECT COUNT(DISTINCT p.id) FROM pengajuan p JOIN detail_sewa d ON d.pengajuan_id=p.id WHERE p.serah_terima_pada>='2026-06-01' AND p.serah_terima_pada<'2026-12-01' AND d.kategori_serah_terima_id IS NOT NULL;

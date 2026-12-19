@@ -1,0 +1,10 @@
+node_modules/
+.sandbox/
+*.log
+.env
+.env.*
+!.env.example
+!.env.docker.example
+*.dump
+*.sql.gz
+public/assets/

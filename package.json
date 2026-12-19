@@ -1,0 +1,25 @@
+{
+    "name":  "roda-rental-analytics",
+    "version":  "1.0.0",
+    "private":  true,
+    "type":  "module",
+    "scripts":  {
+                    "build":  "node frontend/build.mjs",
+                    "seed":  "node scripts/seed.js",
+                    "start":  "php -S 127.0.0.1:4173 -t public",
+                    "test":  "node --test",
+                    "build:prototype":  "node scripts/build.js",
+                    "start:prototype":  "node scripts/serve.js"
+                },
+    "dependencies":  {
+                         "react":  "19.1.0",
+                         "react-dom":  "19.1.0",
+                         "react-is":  "19.1.0",
+                         "recharts":  "3.8.0"
+                     },
+    "devDependencies":  {
+                            "@tailwindcss/cli":  "4.1.12",
+                            "esbuild":  "0.25.9",
+                            "tailwindcss":  "4.1.12"
+                        }
+}

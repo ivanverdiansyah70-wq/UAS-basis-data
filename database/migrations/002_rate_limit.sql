@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS pembatas_akses (
+    kunci CHAR(64) PRIMARY KEY,
+    jumlah INT UNSIGNED NOT NULL,
+    mulai_pada DATETIME NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

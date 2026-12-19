@@ -1,0 +1,11 @@
+node_modules
+.sandbox
+.git
+.env*
+*.log
+*.sql.gz
+*.dump
+public/assets
+assets/dashboard.js
+assets/tailwind.css
+docs/bukti

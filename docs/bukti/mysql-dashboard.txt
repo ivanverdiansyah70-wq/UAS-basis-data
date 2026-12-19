@@ -1,0 +1,35 @@
+﻿bulan	kas	pembayaran
+2026-06	9285000	30
+2026-07	12199000	36
+2026-08	9190000	32
+2026-09	11853000	41
+2026-10	13422500	37
+2026-11	13071000	43
+bulan	sewa
+2026-06	14
+2026-07	15
+2026-08	15
+2026-09	18
+2026-10	17
+2026-11	19
+kode_unit	model	pemakaian
+MB-01	Toyota Avanza	25
+MB-03	Mitsubishi Xpander	16
+MB-05	Honda Brio	16
+MB-04	Suzuki Ertiga	12
+MB-09	Toyota Rush	11
+kode	kode_unit	model	keputusan	tarif_harian_disetujui	kas_bersih
+SW-0001	MB-01	Toyota Avanza	DISETUJUI	425000	425000
+kode_unit	model	nama	ketersediaan
+MB-05	Honda Brio	City Car	Tersedia
+MB-06	Toyota Agya	City Car	Tersedia
+MB-07	Daihatsu Ayla	City Car	Tersedia
+MB-08	Suzuki Ignis	City Car	Tersedia
+MB-01	Toyota Avanza	MPV	Tersedia
+MB-02	Daihatsu Xenia	MPV	Tersedia
+MB-03	Mitsubishi Xpander	MPV	Tersedia
+MB-04	Suzuki Ertiga	MPV	Tersedia
+MB-09	Toyota Rush	SUV	Tersedia
+MB-10	Honda BR-V	SUV	Tersedia
+MB-11	Daihatsu Terios	SUV	Tersedia
+MB-12	Hyundai Creta	SUV	Tersedia

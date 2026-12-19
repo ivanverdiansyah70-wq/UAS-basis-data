@@ -1,0 +1,10 @@
+services:
+  web:
+    networks:
+      tunnel:
+        aliases:
+          - rental-uas
+networks:
+  tunnel:
+    external: true
+    name: horizone_default
