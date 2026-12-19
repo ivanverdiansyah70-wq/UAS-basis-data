@@ -33,6 +33,6 @@ Tes tambahan FK menolak detail duplikat, alokasi merujuk mobil berbeda, dan refu
 
 Bukti screenshot berupa tangkapan browser aktual. Database operasional untuk uji web lokal berada di `roda_uas_dev` dan data transaksi uji tidak digunakan pada database hosting.
 
-Siklus lengkap melalui UI pada database tes juga lulus, kode SW-345B68B34A965BE9. Bukti rowser-workflow.txt dan lur-*.png menunjukkan pengajuan, pelacakan, keputusan, DP, serah terima, dua perpanjangan, pengembalian per unit, tagihan, dan pelunasan.
+Siklus lengkap melalui UI pada database tes juga lulus, kode SW-345B68B34A965BE9. Bukti `browser-workflow.txt` dan `alur-*.png` menunjukkan pengajuan, pelacakan, keputusan, DP, serah terima, dua perpanjangan, pengembalian per unit, tagihan, dan pelunasan.
 
 Hosting: https://rental.horidev.my.id/ telah lulus pengujian HTTPS publik, login cookie Secure, dashboard 36 dan 6 bulan, proteksi document root, serta screenshot katalog/dashboard/grafik. Docker Compose pada VM 103 web dan DB sehat. Lihat docs/bukti/vm-final.txt, public-http.txt, public-browser.txt dan hosting-*.png.
