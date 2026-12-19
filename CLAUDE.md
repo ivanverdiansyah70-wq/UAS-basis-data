@@ -2,7 +2,7 @@
 
 Proyek UAS Sistem Basis Data dan Web untuk mengelola penyewaan kendaraan dan menampilkan grafik yang mudah dibaca.
 
-Lingkup implementasi mencakup website pelanggan dan petugas, CRUD, transaksi PHP/MySQL dan dashboard 36 bulan. Gunakan [README.md](README.md) untuk menjalankan aplikasi.
+Lingkup implementasi mencakup panel petugas tunggal untuk pengujian alur pelanggan, CRUD, transaksi PHP/MySQL dan dashboard 36 bulan. Gunakan [README.md](README.md) untuk menjalankan aplikasi.
 
 ## Dokumen proyek
 

@@ -36,16 +36,16 @@ try {
         requireThat(is_array($input),'JSON harus berupa objek.',400);
         checkCsrf($_SERVER['HTTP_X_CSRF_TOKEN']??($input['csrf']??null));
     }
+    if ($method==='POST' && $resource==='login') respond(login($db,$input));
+    $staff=requireStaff($db);
     if ($method==='GET' && $resource==='katalog') respond(['items'=>fleet($db,true),'categories'=>categories($db),'settings'=>settings($db)]);
     if ($method==='POST') {
-        if ($resource==='login') respond(login($db,$input));
         if ($resource==='pengajuan') { rateLimit($db,'pengajuan',60); respond($rental->submit($input),201); }
         if (in_array($resource,['lacak','konfirmasi','minta-batal'],true)) {
             rateLimit($db,'lacak',40);
             respond(match($resource){'lacak'=>$rental->track($input),'konfirmasi'=>$rental->confirm($input),'minta-batal'=>$rental->requestCancel($input)});
         }
     }
-    $staff=requireStaff($db);
     if ($resource==='logout' && $method==='POST') { logout(); respond(['loggedOut'=>true]); }
     if ($resource==='kategori') respond($method==='GET'?categories($db):categoryMutation($db,$method,$input),$method==='POST'?201:200);
     if ($resource==='mobil') respond($method==='GET'?fleet($db):fleetMutation($db,$method,$input),$method==='POST'?201:200);

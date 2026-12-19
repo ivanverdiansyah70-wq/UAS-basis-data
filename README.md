@@ -1,6 +1,6 @@
 # Roda · Sistem Penyewaan Kendaraan
 
-Aplikasi UAS pengelolaan sewa mobil lepas kunci dengan katalog publik, pengajuan beberapa mobil, pelacakan pelanggan, panel petugas, CRUD master, DP dan alokasi, serah terima, perpanjangan, pengembalian per unit, pelunasan, pembatalan/refund, serta dashboard tiga grafik dari MySQL.
+Aplikasi UAS pengelolaan sewa mobil lepas kunci dengan panel petugas yang mencakup pilihan unit, pengajuan beberapa mobil, pelacakan dan konfirmasi, CRUD master, DP dan alokasi, serah terima, perpanjangan, pengembalian per unit, pelunasan, pembatalan/refund, serta dashboard tiga grafik dari MySQL.
 
 **Repo:** https://github.com/ivanverdiansyah70-wq/UAS-basis-data
 
@@ -28,7 +28,7 @@ php database/seed.php
 php database/seed.php
 ```
 
-Import kedua akan melewati 709 record yang berasal dari fixture sama. CLI `php database/create-admin.php petugas-demo` membuat akun petugas dengan password dari environment `RODA_ADMIN_PASSWORD` (minimal 12 karakter); atur password sebelum menjalankan, jangan commit nilai tersebut. `APP_DEMO=1` mengaktifkan simulasi backend pada dashboard. `npm start` atau `php -S 127.0.0.1:4173 -t public` menjalankan aplikasi. Buka `http://127.0.0.1:4173/`. Pada mesin pengembangan sesi ini, server dev juga tersedia di port 4180. Katalog publik dapat dibuka langsung, panel dan data dashboard memerlukan login petugas.
+Import kedua akan melewati 709 record yang berasal dari fixture sama. CLI `php database/create-admin.php nama-petugas` membuat akun petugas dengan password dari environment `RODA_ADMIN_PASSWORD` (minimal 12 karakter). Untuk lingkungan demo UAS, set `APP_DEMO=1`, `RODA_ADMIN_PASSWORD=demo`, lalu jalankan `php database/create-admin.php demo --demo`. Akun demo dapat dibuat ulang tanpa duplikasi. APP_DEMO=1 juga mengaktifkan simulasi backend di dashboard. `npm start` atau `php -S 127.0.0.1:4173 -t public` menjalankan aplikasi. Buka `http://127.0.0.1:4173/`. Pada mesin pengembangan sesi ini, server dev juga tersedia di port 4180. Halaman awal mengarah ke login. Setelah masuk, dashboard, Buat pengajuan, Lacak & konfirmasi, master, dan penyewaan tersedia dalam navigasi panel petugas. Login demo UAS menggunakan username `demo` dan kata sandi `demo`.
 
 Prototipe lama tetap dapat dijalankan dengan `npm run start:prototype` atau file `index.html`; `npm run build:prototype` membangun kembali prototipe. Aplikasi utama selalu memakai MySQL.
 
@@ -46,11 +46,12 @@ Filter kategori memakai kategori unit saat serah terima dan berlaku untuk jumlah
 
 ## API ringkas
 
-URL `/api.php?resource=...`, GET untuk baca. Respons `{success,data}` atau `{success:false,error:{code,message}}`. Aksi tulis menerima JSON dan header `X-CSRF-Token` dari `GET csrf`; login menghasilkan token baru. Mutasi petugas memerlukan sesi login aktif.
+URL `/api.php?resource=...`, GET untuk baca. Respons `{success,data}` atau `{success:false,error:{code,message}}`. Aksi tulis menerima JSON dan header `X-CSRF-Token` dari `GET csrf`; login menghasilkan token baru. Semua resource operasional memerlukan sesi petugas aktif; health, csrf dan login dapat digunakan sebelum autentikasi.
 
 | Resource | Metode | Payload/parameter penting |
 |---|---|---|
-| `health`, `csrf`, `katalog` | GET | Publik. |
+| `health`, `csrf` | GET | Pemeriksaan kesiapan dan token sebelum login. |
+| `katalog` | GET | Petugas, pilihan unit tersedia untuk pengajuan. |
 | `login`, `logout` | POST | username/password pada login. |
 | `kategori`, `mobil` | GET, POST, PATCH, DELETE | id untuk edit/hapus; atribut master. |
 | `pengajuan` | POST | nama, nomor_hp, mobil_ids[], durasi_menit. |
@@ -94,7 +95,7 @@ docker compose --env-file .env.docker exec -T web php test-suite/baseline.php
 docker compose --env-file .env.docker ps
 ```
 
-Untuk petugas demo, atur `RODA_ADMIN_PASSWORD` pada shell dan jalankan `docker compose --env-file .env.docker run --rm -e RODA_ADMIN_PASSWORD migration php database/create-admin.php petugas-demo`. Endpoint `http://127.0.0.1:4173/api.php?resource=health` memeriksa kesiapan schema/koneksi. MySQL memakai volume persisten dan jaringan privat; web juga terhubung jaringan frontend. Untuk VM gunakan tambahan `-f compose.yaml -f compose.vm.yaml` untuk alias `rental-uas` pada jaringan `horizone_default`. Demo aktif: [rental.horidev.my.id](https://rental.horidev.my.id). Produksi berjalan di VM 103 dengan project `rental-uas-next`, direktori `~/rental-uas-next`, port loopback 4173, alias tunnel `rental-uas`, alias privat `roda-mysql`, dan volume `rental-uas-next_rental-db`. Health, login HTTPS, serta baseline publik telah diuji. Akun petugas demo dibuat di server; kredensial diberikan kepada kelompok secara terkontrol dan tidak disimpan di repo.
+Untuk akun demo UAS dengan APP_DEMO=1, jalankan `docker compose --env-file .env.docker run --rm -e RODA_ADMIN_PASSWORD=demo migration php database/create-admin.php demo --demo`. Endpoint `http://127.0.0.1:4173/api.php?resource=health` memeriksa kesiapan schema/koneksi. MySQL memakai volume persisten dan jaringan privat; web juga terhubung jaringan frontend. Untuk VM gunakan tambahan `-f compose.yaml -f compose.vm.yaml` untuk alias `rental-uas` pada jaringan `horizone_default`. Demo aktif: [rental.horidev.my.id](https://rental.horidev.my.id). Produksi berjalan di VM 103 dengan project `rental-uas-next`, direktori `~/rental-uas-next`, port loopback 4173, alias tunnel `rental-uas`, alias privat `roda-mysql`, dan volume `rental-uas-next_rental-db`. Health, login HTTPS, serta baseline publik telah diuji. Akun demo pendidikan pada server menggunakan username `demo` dan kata sandi `demo` sesuai permintaan pengguna. Kata sandi di MySQL tetap berupa hash. Lingkungan demo memakai data sintetis.
 
 Backup database dengan `mysqldump --single-transaction --no-tablespaces` dari service db, simpan di luar repo dengan izin terbatas. Restore ke database tes terpisah dan bandingkan jumlah serta kas. Saat rollback ke prototipe lama, jalankan `docker compose --env-file .env.docker -f compose.yaml -f compose.vm.yaml -p rental-uas-next stop web` di `~/rental-uas-next`, lalu `docker compose start dashboard` di `~/rental-uas`. Data MySQL dipertahankan di volume persisten. Cadangan sebelum cutover berada di `~/rental-uas-backups/`. Untuk update biasa, backup terlebih dahulu, kemudian build web, jalankan migrasi idempoten, recreate web dan periksa health. Jangan menghapus volume data transaksi. Pada host Linux pastikan `deploy/mysql-init.sh` dapat dibaca oleh user MySQL di container (`chmod a+r deploy/mysql-init.sh`).
 

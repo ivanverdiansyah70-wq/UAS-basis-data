@@ -1,6 +1,6 @@
 # PRD Sistem Penyewaan Kendaraan
 
-> Implementasi mencakup katalog publik, panel petugas, transaksi lengkap, master CRUD, dashboard MySQL dan inovasi ketersediaan/keterlambatan. Rincian menjalankan aplikasi ada di [README](README.md).
+> Implementasi memakai satu panel petugas untuk seluruh pengujian, termasuk pembuatan pengajuan, pelacakan dan konfirmasi pelanggan, transaksi lengkap, master CRUD, dashboard MySQL dan inovasi ketersediaan/keterlambatan. Rincian menjalankan aplikasi ada di [README](README.md).
 
 Dokumen ini mencatat rancangan produk berdasarkan keputusan diskusi. Referensi UI panel petugas dan susunan dashboard dijelaskan di bagian navigasi. Rancangan basis data ada di [BASIS-DATA.md](BASIS-DATA.md).
 
@@ -86,7 +86,7 @@ Untuk layar kecil, formulir pengajuan, status, dan dashboard harus bisa dibaca s
 
 | Area | Layar dan tindakan yang direncanakan |
 | --- | --- |
-| Publik | Katalog dan detail mobil, formulir multi-unit, bukti kode pengajuan, serta pelacakan dan konfirmasi tawaran. |
+| Panel petugas — pengujian pelanggan | Pilihan unit tersedia, formulir multi-unit, bukti kode pengajuan, serta pelacakan dan konfirmasi tawaran dalam panel setelah login. |
 | Petugas | Login, dashboard, CRUD mobil dan kategori, antrean pengajuan, rincian pembayaran dan aktivitas setiap unit, serta pengaturan jam tutup. |
 
 ### Referensi UI panel petugas

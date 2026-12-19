@@ -4,10 +4,10 @@ Gunakan rekaman yang menunjukkan proses dari browser serta bukti SQL di terminal
 
 | Durasi usulan | Visual | Narasi |
 |---|---|---|
-| 0:00–0:30 | Katalog Roda | Sistem sewa mobil lepas kunci satu lokasi, pengajuan pada hari yang sama. |
+| 0:00–0:30 | Login dan dashboard Roda | Sistem sewa mobil lepas kunci satu lokasi, pengajuan pada hari yang sama. |
 | 0:30–1:20 | ERD dan DDL | Pengajuan memiliki banyak detail sewa. Alokasi aktif membatasi satu unit dalam satu transaksi aktif. Pembayaran merujuk pengajuan. |
 | 1:20–2:10 | Login dan CRUD kategori/mobil | Tambah master dummy, baca, edit tarif, hapus jika belum memiliki histori. |
-| 2:10–3:00 | Katalog, pilih dua unit, lacak | Nama dan nomor HP bersama kode pengajuan digunakan untuk memeriksa status. |
+| 2:10–3:00 | Buat pengajuan, pilih dua unit dan lacak dari panel | Nama dan nomor HP bersama kode pengajuan digunakan untuk memeriksa status. |
 | 3:00–4:00 | Petugas memutuskan, konfirmasi, DP | DP 30% dikunci bersama alokasi dalam satu transaksi. Persetujuan sebagian memerlukan konfirmasi versi terkini. |
 | 4:00–5:30 | Serah terima, perpanjangan, pengembalian | Tenggat awal mengikuti waktu aktual, perpanjangan per unit. Unit kembali tersedia setelah diperiksa; saldo setelah unit terakhir kembali. |
 | 5:30–6:30 | Dashboard dan filter | Pendapatan kas berdasarkan pembayaran, jumlah sewa berdasarkan serah terima, peringkat dari detail historis. Bandingkan enam bulan Rp69.020.500 dan 98 sewa. |

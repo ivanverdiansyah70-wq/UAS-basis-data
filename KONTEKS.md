@@ -1,6 +1,6 @@
 # Konteks UAS Sistem Basis Data dan Web
 
-Lingkup implementasi mencakup aplikasi penyewaan lengkap, dashboard admin, data mentah, dan tiga grafik dari 36 bulan simulasi. [README](README.md) menjelaskan cara menjalankan aplikasi dan dataset.
+Lingkup implementasi mencakup aplikasi penyewaan lengkap dalam satu panel petugas, dashboard admin, data mentah, dan tiga grafik dari 36 bulan simulasi. Pengujian alur pelanggan dilakukan melalui panel yang sama setelah login. [README](README.md) menjelaskan cara menjalankan aplikasi dan dataset.
 
 ## Tujuan proyek
 

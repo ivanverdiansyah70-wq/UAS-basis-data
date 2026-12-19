@@ -5,7 +5,7 @@ Tanggal pengujian 20 Desember 2026 (WIB). Data pengujian operasional menggunakan
 | ID | Skenario dan bukti aktual | Status |
 |---|---|---|
 | T01 | Import pertama 709; kedua 0 ditambah, 709 dilewati di dev dan test. | Lulus |
-| T02 | HTTP login salah 401, token salah 403, akses tanpa sesi 401, login benar dan logout; `http-test.txt`. | Lulus |
+| T02 | HTTP login salah 401, token salah 403, akses tanpa sesi ke dashboard, katalog, pengajuan, lacak, konfirmasi dan batal 401; demo/demo berhasil dan logout; `http-test.txt`. | Lulus |
 | T03 | CRUD kategori dan mobil, duplikasi ditolak, SELECT sesudah edit, hapus dummy; PHP dan HTTP. | Lulus |
 | T04 | Unit historis tak terhapus, nonaktif ketika alokasi ditolak. | Lulus |
 | T05 | Dua detail satu kode, lacak dengan HP benar, HP salah dan duplikasi ditolak tanpa data parsial. | Lulus |
@@ -33,6 +33,8 @@ Tes tambahan FK menolak detail duplikat, alokasi merujuk mobil berbeda, dan refu
 
 Bukti screenshot berupa tangkapan browser aktual. Database operasional untuk uji web lokal berada di `roda_uas_dev` dan data transaksi uji tidak digunakan pada database hosting.
 
-Siklus lengkap melalui UI pada database tes juga lulus, kode SW-345B68B34A965BE9. Bukti `browser-workflow.txt` dan `alur-*.png` menunjukkan pengajuan, pelacakan, keputusan, DP, serah terima, dua perpanjangan, pengembalian per unit, tagihan, dan pelunasan.
+Siklus lengkap melalui UI pada database tes juga lulus, kode SW-7614AA24B8D81969. Bukti `browser-workflow.txt` dan `alur-*.png` menunjukkan pengajuan, pelacakan, keputusan, DP, serah terima, dua perpanjangan, pengembalian per unit, tagihan, dan pelunasan.
 
 Hosting: https://rental.horidev.my.id/ telah lulus pengujian HTTPS publik, login cookie Secure, dashboard 36 dan 6 bulan, proteksi document root, serta screenshot katalog/dashboard/grafik. Docker Compose pada VM 103 web dan DB sehat. Lihat docs/bukti/vm-final.txt, public-http.txt, public-browser.txt dan hosting-*.png.
+
+Revisi satu panel (20 Desember 2026): login adalah halaman awal, Buat pengajuan dan Lacak & konfirmasi tersedia di sidebar dashboard. Pengujian siklus transaksi dan screenshot diulang dengan akun demo. Endpoint operasional ditolak tanpa sesi. Hosting mengembalikan HTTP 302 ke login untuk root dan 401 untuk katalog tanpa sesi. Baseline historis tetap cocok; satu pengajuan tambahan pada VM disimpan sebagai data aktivitas pengguna.

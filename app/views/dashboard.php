@@ -43,8 +43,9 @@
         <span class="nav-label">Operasional</span>
         <a class="nav-link" href="index.php?page=fleet">Armada &amp; kategori</a>
         <a class="nav-link" href="index.php?page=applications">Pengajuan &amp; sewa</a>
+        <a class="nav-link" href="index.php?page=catalog">Buat pengajuan</a>
+        <a class="nav-link" href="index.php?page=track">Lacak &amp; konfirmasi</a>
         <a class="nav-link" href="index.php?page=settings">Pengaturan</a>
-        <a class="nav-link" href="index.php">Katalog publik</a>
         <button class="button" id="logout" type="button">Keluar</button>
       </nav>
       <div class="sidebar-source">

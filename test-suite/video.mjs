@@ -1,10 +1,10 @@
 import fs from 'node:fs/promises'
 import assert from 'node:assert/strict'
 const scenes=[
- ['katalog-desktop.png','Roda · Sistem penyewaan mobil','Katalog menampilkan unit aktif dan tersedia. Pelanggan memilih unit untuk hari ini.'],
+ ['dashboard-desktop.png','Roda · Sistem penyewaan mobil','Dashboard petugas menjadi pusat pengujian seluruh fitur penyewaan.'],
  ['login-desktop.png','Autentikasi petugas','Petugas masuk melalui sesi PHP dengan token CSRF.'],
  ['crud-desktop.png','CRUD master','Kategori dan mobil dikelola melalui daftar, tambah, edit, hapus dan status aktif.'],
- ['alur-pilih-unit.png','Pengajuan multi-unit','Dua mobil dapat diajukan dengan satu nama, nomor HP dan durasi sewa.'],
+ ['alur-pilih-unit.png','Pengajuan multi-unit di panel','Dua mobil dapat diajukan dengan satu nama, nomor HP dan durasi sewa.'],
  ['alur-kode.png','Bukti pengajuan','Sistem menghasilkan kode pelacakan unik.'],
  ['alur-lacak.png','Pelacakan pelanggan','Kode pengajuan dan nomor HP membuka daftar unit, pembayaran serta riwayat.'],
  ['alur-persetujuan.png','Persetujuan petugas','Tarif unit dikunci saat persetujuan; penawaran sebagian perlu konfirmasi pelanggan.'],
