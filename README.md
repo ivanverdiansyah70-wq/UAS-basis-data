@@ -12,7 +12,7 @@ Aplikasi UAS pengelolaan sewa mobil lepas kunci dengan panel petugas yang mencak
 - DocumentRoot **public/**. SQL, konfigurasi, dataset asli dan source internal disimpan di luar document root.
 - Laragon teruji PHP 8.3.33/MySQL 8.4.3. Image Docker teruji PHP 8.3.38/MySQL 8.4.13 dengan digest terpin di Dockerfile dan compose.yaml.
 
-Lihat [PRD](PRD.md), [rancangan basis data](BASIS-DATA.md), [rencana implementasi](RENCANA-IMPLEMENTASI-UAS.md), [progres](docs/PROGRES-UAS.md), [matriks uji](docs/MATRIKS-UJI.md), [kueri pembanding](database/queries/dashboard.sql), dan [materi video](docs/NASKAH-VIDEO.md).
+Lihat [ARD (arsitektur implementasi)](ARD.md), [PRD](PRD.md), [rancangan basis data](BASIS-DATA.md), [rencana implementasi](RENCANA-IMPLEMENTASI-UAS.md), [progres](docs/PROGRES-UAS.md), [matriks uji](docs/MATRIKS-UJI.md), [kueri pembanding](database/queries/dashboard.sql), dan [materi video](docs/NASKAH-VIDEO.md).
 
 ## Instalasi lokal (Laragon)
 
